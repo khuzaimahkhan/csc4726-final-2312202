@@ -1,0 +1,2 @@
+30 2 * * * /bin/bash /home/khuzaimah/csc4726-final-2312202/backup.sh sales202
+30 2 * * * /bin/bash /home/khuzaimah/csc4726-final-2312202/backup.sh hr202
