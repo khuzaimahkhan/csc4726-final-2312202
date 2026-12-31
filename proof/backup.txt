@@ -1,0 +1,5 @@
+Usage: sudo ./backup.sh team
+/srv/nothing does not exist
+Backup saved to /srv/backups/sales202_2026-12-31.tar.gz
+srv/sales202/
+srv/sales202/target.txt
